@@ -11,9 +11,12 @@ EditorBuildSettings:
   - enabled: 0
     path: Assets/Scenes/P1_ARBasicsScene.unity
     guid: 23350727daa0b6246ac983cb6dcaf237
-  - enabled: 1
+  - enabled: 0
     path: Assets/Scenes/P2_TrackingDiagnosticsScene.unity
     guid: e1b4b4bc946ce88499bab99cf94220c5
+  - enabled: 1
+    path: Assets/Scenes/P3_ShaderRenderingScene.unity
+    guid: 94e24be4e1f818a40822e5bc5469b5b4
   m_configObjects:
     UnityEditor.XR.ARCore.ARCoreSettings: {fileID: 11400000, guid: 61d232410f110e84d8f89f845276b968, type: 2}
     com.unity.xr.management.loader_settings: {fileID: 11400000, guid: 26d5a31df752385449a13bfb3b12880d, type: 2}
