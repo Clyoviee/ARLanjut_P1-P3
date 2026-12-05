@@ -11,10 +11,10 @@ EditorBuildSettings:
   - enabled: 0
     path: Assets/Scenes/P1_ARBasicsScene.unity
     guid: 23350727daa0b6246ac983cb6dcaf237
-  - enabled: 0
+  - enabled: 1
     path: Assets/Scenes/P2_TrackingDiagnosticsScene.unity
     guid: e1b4b4bc946ce88499bab99cf94220c5
-  - enabled: 1
+  - enabled: 0
     path: Assets/Scenes/P3_ShaderRenderingScene.unity
     guid: 94e24be4e1f818a40822e5bc5469b5b4
   m_configObjects:
