@@ -168,7 +168,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   namaMahasiswa: Claudia Alamanda Sugianto
   nimMahasiswa: 42240176
-  cloudEndpointUrl: https://raw.githubusercontent.com/Clyoviee/ARLanjut_P1-P3/refs/heads/main/cloud_status.json?token=GHSAT0AAAAAAESE6SHGAUQP4SALQRU7VTH42ZUQ4AQ
+  cloudEndpointUrl: https://raw.githubusercontent.com/Clyoviee/ARLanjut_P1-P3/refs/heads/main/cloud_status.json
   targetCubeRenderer: {fileID: 2224136674919622986}
   targetCubeTransform: {fileID: 2224136674919622985}
   mainDirectionalLight: {fileID: 705507994}
@@ -903,7 +903,7 @@ GameObject:
   - component: {fileID: 658109343}
   - component: {fileID: 658109342}
   m_Layer: 5
-  m_Name: Reset Posisi Kubus
+  m_Name: Bts_Reset
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1261,7 +1261,7 @@ GameObject:
   - component: {fileID: 722884645}
   - component: {fileID: 722884644}
   m_Layer: 5
-  m_Name: Text (TMP)
+  m_Name: Reset Posisi Kubus
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1307,7 +1307,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: Button
+  m_text: Reset Posisi Kubus
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -1659,7 +1659,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: Button
+  m_text: Ganti Status IOT
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -1794,7 +1794,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: Button
+  m_text: Sync Cloud
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -1929,7 +1929,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: Button
+  m_text: Uji Cahya Redup
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -2064,7 +2064,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: Button
+  m_text: Kunci Skala 1:1
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
