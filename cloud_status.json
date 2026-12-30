@@ -1,0 +1,11 @@
+
+{
+  "device_id": "LAB-NODE-01",
+  "mahasiswa_nama": "Claudia Alamanda Sugianto",
+  "mahasiswa_nim": "42240176",
+  "status_alarm": "AMAN",
+  "pesan": "Data IoT berhasil tersinkron dari GitHub Cloud",
+  "suhu": 26.8,
+  "kelembapan": 58,
+  "model_scale": 0.25
+}
